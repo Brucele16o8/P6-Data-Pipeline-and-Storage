@@ -1,0 +1,36 @@
+{
+  "aws_region": "ap-southeast-2",
+  "bucket_env_var": "DATA_PIPELINE_S3_BUCKET",
+  "datasets": {
+    "product_information": {
+      "description": "Product reference data crawled in Project 5.",
+      "local_path": "data/input/product_information.jsonl",
+      "source_name": "product_information",
+      "target_table": "raw.product_information_json",
+      "file_format": "jsonl",
+      "s3_raw_prefix": "raw/source=product_information",
+      "s3_ready_prefix": "control/ready/source=product_information",
+      "required_fields": []
+    },
+    "ip_locations": {
+      "description": "IP location lookup records exported as JSONL.",
+      "local_path": "data/input/ip_locations.jsonl",
+      "source_name": "ip_locations",
+      "target_table": "raw.ip_locations_json",
+      "file_format": "jsonl",
+      "s3_raw_prefix": "raw/source=ip_locations",
+      "s3_ready_prefix": "control/ready/source=ip_locations",
+      "required_fields": []
+    },
+    "raw_events": {
+      "description": "Large MongoDB raw events dataset. Registered now; loaded later.",
+      "local_path": "data/input/raw_events_sample.jsonl",
+      "source_name": "raw_events",
+      "target_table": "raw.raw_events_json",
+      "file_format": "jsonl",
+      "s3_raw_prefix": "raw/source=raw_events",
+      "s3_ready_prefix": "control/ready/source=raw_events",
+      "required_fields": []
+    }
+  }
+}

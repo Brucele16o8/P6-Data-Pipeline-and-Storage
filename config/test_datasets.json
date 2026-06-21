@@ -1,0 +1,30 @@
+{
+  "aws_region": "ap-southeast-2",
+  "bucket_env_var": "DATA_PIPELINE_S3_BUCKET",
+  "datasets": {
+    "product_information": {
+      "description": "Fixture product reference data for local tests.",
+      "local_path": "tests/fixtures/valid_product_small.jsonl",
+      "source_name": "product_information",
+      "target_table": "raw.product_information_json",
+      "file_format": "jsonl",
+      "s3_raw_prefix": "raw/source=product_information",
+      "s3_ready_prefix": "control/ready/source=product_information",
+      "required_fields": [
+        "product_id"
+      ]
+    },
+    "ip_locations": {
+      "description": "Fixture IP location data for local tests.",
+      "local_path": "tests/fixtures/valid_ip_locations_small.jsonl",
+      "source_name": "ip_locations",
+      "target_table": "raw.ip_locations_json",
+      "file_format": "jsonl",
+      "s3_raw_prefix": "raw/source=ip_locations",
+      "s3_ready_prefix": "control/ready/source=ip_locations",
+      "required_fields": [
+        "country_code"
+      ]
+    }
+  }
+}
