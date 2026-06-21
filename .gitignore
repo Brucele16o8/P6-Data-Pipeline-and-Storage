@@ -9,6 +9,10 @@ __pycache__/
 !.env.example
 reports/*
 !reports/.gitkeep
+!reports/*.md
+!reports/*.csv
+!reports/*.json
+*.egg-info/
 data/input/*.jsonl
 data/input/*.json
 data/input/*.csv

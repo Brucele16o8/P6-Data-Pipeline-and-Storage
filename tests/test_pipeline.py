@@ -2,7 +2,7 @@ from pathlib import Path
 import unittest
 
 from data_pipeline.config import DatasetConfig
-from data_pipeline.pipeline import RawIngestionPipeline
+from data_pipeline.pipeline import RawIngestionPipeline, export_to_s3
 
 
 class PipelineTests(unittest.TestCase):
@@ -36,6 +36,21 @@ class PipelineTests(unittest.TestCase):
             )
         )
         self.assertTrue(manifest.source_uri.endswith("/valid_product_small.jsonl"))
+
+    def test_export_to_s3_wrapper_builds_manifest_from_config(self):
+        manifest = export_to_s3(
+            dataset_name="ip_locations",
+            config_path=Path("config/test_datasets.json"),
+            bucket="example-bucket",
+            dry_run=True,
+        )
+
+        self.assertEqual(manifest.dataset_name, "ip_locations")
+        self.assertEqual(manifest.target_table, "raw.ip_locations_json")
+        self.assertEqual(manifest.record_count, 2)
+        self.assertTrue(
+            manifest.source_uri.startswith("s3://example-bucket/raw/source=ip_locations/")
+        )
 
 
 if __name__ == "__main__":

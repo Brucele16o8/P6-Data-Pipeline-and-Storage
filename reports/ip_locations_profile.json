@@ -1,0 +1,126 @@
+{
+  "dataset_name": "ip_locations",
+  "fields": {
+    "city": {
+      "distinct_count": 0,
+      "field_name": "city",
+      "null_count": 3239628,
+      "null_percentage": 100.0,
+      "sample_values": [],
+      "total_records": 3239628,
+      "type_counts": {
+        "null": 3239628
+      }
+    },
+    "country": {
+      "distinct_count": 0,
+      "field_name": "country",
+      "null_count": 3239628,
+      "null_percentage": 100.0,
+      "sample_values": [],
+      "total_records": 3239628,
+      "type_counts": {
+        "null": 3239628
+      }
+    },
+    "error_message": {
+      "distinct_count": 1,
+      "field_name": "error_message",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        "The database file does not seem to exist.",
+        "The database file does not seem to exist.",
+        "The database file does not seem to exist.",
+        "The database file does not seem to exist.",
+        "The database file does not seem to exist."
+      ],
+      "total_records": 3239628,
+      "type_counts": {
+        "str": 3239628
+      }
+    },
+    "ip": {
+      "distinct_count": ">=1000",
+      "field_name": "ip",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        "37.170.17.183",
+        "194.193.38.240",
+        "212.237.237.184",
+        "121.200.6.91",
+        "24.133.169.84"
+      ],
+      "total_records": 3239628,
+      "type_counts": {
+        "str": 3239628
+      }
+    },
+    "latitude": {
+      "distinct_count": 0,
+      "field_name": "latitude",
+      "null_count": 3239628,
+      "null_percentage": 100.0,
+      "sample_values": [],
+      "total_records": 3239628,
+      "type_counts": {
+        "null": 3239628
+      }
+    },
+    "longitude": {
+      "distinct_count": 0,
+      "field_name": "longitude",
+      "null_count": 3239628,
+      "null_percentage": 100.0,
+      "sample_values": [],
+      "total_records": 3239628,
+      "type_counts": {
+        "null": 3239628
+      }
+    },
+    "processed_at": {
+      "distinct_count": 0,
+      "field_name": "processed_at",
+      "null_count": 3239628,
+      "null_percentage": 100.0,
+      "sample_values": [],
+      "total_records": 3239628,
+      "type_counts": {
+        "null": 3239628
+      }
+    },
+    "region": {
+      "distinct_count": 0,
+      "field_name": "region",
+      "null_count": 3239628,
+      "null_percentage": 100.0,
+      "sample_values": [],
+      "total_records": 3239628,
+      "type_counts": {
+        "null": 3239628
+      }
+    },
+    "status": {
+      "distinct_count": 1,
+      "field_name": "status",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        "lookup_failed",
+        "lookup_failed",
+        "lookup_failed",
+        "lookup_failed",
+        "lookup_failed"
+      ],
+      "total_records": 3239628,
+      "type_counts": {
+        "str": 3239628
+      }
+    }
+  },
+  "possible_primary_keys": [],
+  "relationship_candidates": [],
+  "source_path": "data/input/ip_locations.jsonl",
+  "total_records": 3239628
+}

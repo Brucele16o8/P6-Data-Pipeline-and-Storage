@@ -1,12 +1,13 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 from pathlib import Path
 
 from data_pipeline.config import DatasetConfig, load_project_config
 from data_pipeline.logging_config import configure_logging
-from data_pipeline.pipeline import RawIngestionPipeline
+from data_pipeline.pipeline import export_to_s3
 from data_pipeline.profiling import profile_jsonl
 from data_pipeline.validation import validate_jsonl_file
 
@@ -20,15 +21,12 @@ def _load_dataset(config_path: Path, dataset_name: str) -> DatasetConfig:
 
 
 def export_dataset(args: argparse.Namespace) -> None:
-    project_config = load_project_config(args.config)
-    dataset = project_config.get_dataset(args.dataset)
-    bucket = project_config.resolve_bucket(args.bucket)
-    pipeline = RawIngestionPipeline.from_dataset_config(
-        dataset,
-        bucket=bucket,
+    manifest = export_to_s3(
+        dataset_name=args.dataset,
+        config_path=args.config,
+        bucket=args.bucket,
         dry_run=args.dry_run,
     )
-    manifest = pipeline.run()
     print(json.dumps(manifest.to_dict(), indent=2, sort_keys=True))
 
 
@@ -49,19 +47,77 @@ def profile_dataset(args: argparse.Namespace) -> None:
         dataset_name=dataset.name,
         max_distinct_values=args.max_distinct_values,
     )
+    output_name = dataset.name
+
+    if dataset.name == "product_information":
+        report.fields = {
+            field_name: field_profile
+            for field_name, field_profile in report.fields.items()
+            if _is_basic_product_field(field_name)
+        }
+        report.relationship_candidates = [
+            field_name
+            for field_name in report.relationship_candidates
+            if _is_basic_product_field(field_name)
+        ]
+        output_name = "product_information_basic_react_data"
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    json_path = args.output_dir / f"{dataset.name}_profile.json"
-    markdown_path = args.output_dir / f"{dataset.name}_profile.md"
+    json_path = args.output_dir / f"{output_name}_profile.json"
+    markdown_path = args.output_dir / f"{output_name}_profile.md"
+    null_counts_path = args.output_dir / f"{output_name}_null_counts.csv"
 
     json_path.write_text(
         json.dumps(report.to_dict(), indent=2, sort_keys=True),
         encoding="utf-8",
     )
     markdown_path.write_text(report.to_markdown(), encoding="utf-8")
+    _write_null_counts_csv(
+        null_counts_path,
+        dataset_name=dataset.name,
+        target_table=dataset.target_table,
+        report=report,
+    )
 
     print(f"Wrote {json_path}")
     print(f"Wrote {markdown_path}")
+    print(f"Wrote {null_counts_path}")
+
+
+def _is_basic_product_field(field_name: str) -> bool:
+    return (
+        "." not in field_name
+        and field_name not in {"react_data", "react_data_basic"}
+    ) or field_name.startswith("react_data_basic.")
+
+
+def _write_null_counts_csv(
+    output_path: Path,
+    dataset_name: str,
+    target_table: str,
+    report,
+) -> None:
+    rows = []
+    for field_name, field_profile in sorted(report.fields.items()):
+        field_summary = field_profile.to_dict()
+        rows.append(
+            {
+                "dataset_name": dataset_name,
+                "target_table": target_table,
+                "column_name": field_name,
+                "record_count": report.total_records,
+                "null_count": field_summary["null_count"],
+                "non_null_count": report.total_records - field_summary["null_count"],
+                "null_percentage": field_summary["null_percentage"],
+                "type_counts": json.dumps(field_summary["type_counts"], sort_keys=True),
+                "distinct_count": field_summary["distinct_count"],
+            }
+        )
+
+    with output_path.open("w", newline="", encoding="utf-8") as file_obj:
+        writer = csv.DictWriter(file_obj, fieldnames=list(rows[0].keys()))
+        writer.writeheader()
+        writer.writerows(rows)
 
 
 def list_datasets(args: argparse.Namespace) -> None:

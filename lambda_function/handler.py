@@ -16,7 +16,10 @@ s3 = boto3.client("s3")
 redshift = boto3.client("redshift-data")
 
 
-def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
+def trigger_redshift_load(event: dict[str, Any], context: Any) -> dict[str, Any]:
+    """Assignment-facing Lambda entry point for loading S3 data into Redshift."""
+    # AWS replacement for the original assignment pseudocode:
+    # trigger_bigquery_load() -> trigger_redshift_load()
     results = []
     for record in event.get("Records", []):
         bucket = record["s3"]["bucket"]["name"]
@@ -26,6 +29,10 @@ def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
             continue
         results.append(process_ready_manifest(bucket, key))
     return {"results": results}
+
+
+def lambda_handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
+    return trigger_redshift_load(event, context)
 
 
 def process_ready_manifest(bucket: str, key: str) -> dict[str, Any]:

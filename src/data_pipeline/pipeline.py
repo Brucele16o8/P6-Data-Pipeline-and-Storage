@@ -3,13 +3,34 @@ from __future__ import annotations
 import logging
 from dataclasses import dataclass
 from datetime import UTC, date, datetime
+from pathlib import Path
 
-from data_pipeline.config import DatasetConfig
+from data_pipeline.config import DatasetConfig, load_project_config
 from data_pipeline.exporters import ExportStrategy, create_export_strategy
 from data_pipeline.manifest import IngestionManifest, generate_run_id, sha256_file
 from data_pipeline.storage import S3StorageAdapter, StorageAdapter
 
 logger = logging.getLogger(__name__)
+
+
+def export_to_s3(
+    dataset_name: str,
+    config_path: Path = Path("config/datasets.json"),
+    bucket: str | None = None,
+    dry_run: bool = False,
+) -> IngestionManifest:
+    """Assignment-facing entry point for exporting a configured dataset to S3."""
+    # AWS replacement for the original assignment pseudocode:
+    # export_to_gcs() -> export_to_s3()
+    project_config = load_project_config(config_path)
+    dataset = project_config.get_dataset(dataset_name)
+    resolved_bucket = project_config.resolve_bucket(bucket)
+    pipeline = RawIngestionPipeline.from_dataset_config(
+        dataset,
+        bucket=resolved_bucket,
+        dry_run=dry_run,
+    )
+    return pipeline.run()
 
 
 @dataclass

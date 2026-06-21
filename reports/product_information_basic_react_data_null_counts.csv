@@ -1,0 +1,45 @@
+dataset_name,target_table,column_name,record_count,null_count,non_null_count,null_percentage,type_counts,distinct_count
+product_information,raw.product_information_json,active,19417,0,19417,0.0,"{""bool"": 19417}",2
+product_information,raw.product_information_json,attempts,19417,0,19417,0.0,"{""list"": 19417}",>=1000
+product_information,raw.product_information_json,category,19417,1035,18382,5.3304,"{""int"": 4576, ""null"": 1035, ""str"": 13806}",38
+product_information,raw.product_information_json,category_name,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",52
+product_information,raw.product_information_json,country_store,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",6
+product_information,raw.product_information_json,crawl_url_strategy,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",3
+product_information,raw.product_information_json,currency,19417,19417,0,100.0,"{""null"": 19417}",0
+product_information,raw.product_information_json,error_message,19417,19177,240,98.764,"{""null"": 19177, ""str"": 240}",4
+product_information,raw.product_information_json,failure_reason,19417,18382,1035,94.6696,"{""null"": 18382, ""str"": 1035}",1
+product_information,raw.product_information_json,name,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,original_url,19417,0,19417,0.0,"{""str"": 19417}",>=1000
+product_information,raw.product_information_json,price,19417,1036,18381,5.3355,"{""null"": 1036, ""str"": 18381}",>=1000
+product_information,raw.product_information_json,product_id,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,product_name,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,react_data_basic.attribute_set,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",4
+product_information,raw.product_information_json,react_data_basic.attribute_set_id,19417,1035,18382,5.3304,"{""int"": 18382, ""null"": 1035}",4
+product_information,raw.product_information_json,react_data_basic.category,19417,1035,18382,5.3304,"{""int"": 4576, ""null"": 1035, ""str"": 13806}",38
+product_information,raw.product_information_json,react_data_basic.category_name,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",52
+product_information,raw.product_information_json,react_data_basic.collection,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",71
+product_information,raw.product_information_json,react_data_basic.collection_id,19417,1574,17843,8.1063,"{""null"": 1574, ""str"": 17843}",70
+product_information,raw.product_information_json,react_data_basic.fixed_silver_weight,19417,1035,18382,5.3304,"{""float"": 3, ""int"": 18379, ""null"": 1035}",4
+product_information,raw.product_information_json,react_data_basic.gold_weight,19417,1040,18377,5.3561,"{""null"": 1040, ""str"": 18377}",>=1000
+product_information,raw.product_information_json,react_data_basic.material_design,19417,19392,25,99.8712,"{""null"": 19392, ""str"": 25}",1
+product_information,raw.product_information_json,react_data_basic.max_price,19417,1036,18381,5.3355,"{""null"": 1036, ""str"": 18381}",>=1000
+product_information,raw.product_information_json,react_data_basic.max_price_format,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,react_data_basic.min_price,19417,1036,18381,5.3355,"{""null"": 1036, ""str"": 18381}",>=1000
+product_information,raw.product_information_json,react_data_basic.min_price_format,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,react_data_basic.name,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,react_data_basic.none_metal_weight,19417,1035,18382,5.3304,"{""int"": 18381, ""null"": 1035, ""str"": 1}",2
+product_information,raw.product_information_json,react_data_basic.price,19417,1036,18381,5.3355,"{""null"": 1036, ""str"": 18381}",>=1000
+product_information,raw.product_information_json,react_data_basic.product_id,19417,1035,18382,5.3304,"{""int"": 18382, ""null"": 1035}",>=1000
+product_information,raw.product_information_json,react_data_basic.product_type,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",15
+product_information,raw.product_information_json,react_data_basic.product_type_value,19417,1055,18362,5.4334,"{""null"": 1055, ""str"": 18362}",14
+product_information,raw.product_information_json,react_data_basic.qty,19417,1035,18382,5.3304,"{""int"": 18382, ""null"": 1035}",1
+product_information,raw.product_information_json,react_data_basic.sku,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,react_data_basic.store_code,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",6
+product_information,raw.product_information_json,react_data_basic.type_id,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",4
+product_information,raw.product_information_json,requested_product_id,19417,0,19417,0.0,"{""str"": 19417}",>=1000
+product_information,raw.product_information_json,resolved_url,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,scraped_at,19417,0,19417,0.0,"{""str"": 19417}",>=1000
+product_information,raw.product_information_json,sku,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",>=1000
+product_information,raw.product_information_json,source_url,19417,0,19417,0.0,"{""str"": 19417}",>=1000
+product_information,raw.product_information_json,status,19417,0,19417,0.0,"{""str"": 19417}",2
+product_information,raw.product_information_json,store_code,19417,1035,18382,5.3304,"{""null"": 1035, ""str"": 18382}",6

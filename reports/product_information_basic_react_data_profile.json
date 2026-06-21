@@ -1,0 +1,1041 @@
+{
+  "dataset_name": "product_information",
+  "fields": {
+    "active": {
+      "distinct_count": 2,
+      "field_name": "active",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "bool": 19417
+      }
+    },
+    "attempts": {
+      "distinct_count": ">=1000",
+      "field_name": "attempts",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        [
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.co.uk/glamira-ring-pemangile.html?alloy=red-585&diamond=diamond-Swarovsky&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting",
+            "status_code": 403,
+            "strategy": "original_url",
+            "url": "https://www.glamira.co.uk/glamira-ring-pemangile.html?alloy=red-585&diamond=diamond-Swarovsky&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.co.uk/catalog/product/view/id/100003",
+            "status_code": 403,
+            "strategy": "source_domain_product_id_url",
+            "url": "https://www.glamira.co.uk/catalog/product/view/id/100003"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com.au/catalog/product/view/id/100003",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.com.au/catalog/product/view/id/100003"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com/catalog/product/view/id/100003",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.com/catalog/product/view/id/100003"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.ca/catalog/product/view/id/100003",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ca/catalog/product/view/id/100003"
+          },
+          {
+            "product_id_matches": true,
+            "react_data_found": true,
+            "resolved_url": "https://www.glamira.ie/catalog/product/view/id/100003",
+            "status_code": 200,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ie/catalog/product/view/id/100003"
+          }
+        ],
+        [
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com.au/glamira-ring-pieretta.html?itm_source=recommendation&itm_medium=sorting&diamond=amethyst&stone2=diamond-Brillant&stone3=diamond-Brillant&alloy=yellow_white-585",
+            "status_code": 403,
+            "strategy": "original_url",
+            "url": "https://www.glamira.com.au/glamira-ring-pieretta.html?itm_source=recommendation&itm_medium=sorting&diamond=amethyst&stone2=diamond-Brillant&stone3=diamond-Brillant&alloy=yellow_white-585"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com.au/catalog/product/view/id/100004",
+            "status_code": 403,
+            "strategy": "source_domain_product_id_url",
+            "url": "https://www.glamira.com.au/catalog/product/view/id/100004"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com/catalog/product/view/id/100004",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.com/catalog/product/view/id/100004"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.co.uk/catalog/product/view/id/100004",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.co.uk/catalog/product/view/id/100004"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.ca/catalog/product/view/id/100004",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ca/catalog/product/view/id/100004"
+          },
+          {
+            "product_id_matches": true,
+            "react_data_found": true,
+            "resolved_url": "https://www.glamira.ie/catalog/product/view/id/100004",
+            "status_code": 200,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ie/catalog/product/view/id/100004"
+          }
+        ],
+        [
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com.au/glamira-ring-pravin.html?alloy=red-585&diamond=diamond-Brillant&stone2=diamond-Brillant&itm_source=recommendation&itm_medium=sorting",
+            "status_code": 403,
+            "strategy": "original_url",
+            "url": "https://www.glamira.com.au/glamira-ring-pravin.html?alloy=red-585&diamond=diamond-Brillant&stone2=diamond-Brillant&itm_source=recommendation&itm_medium=sorting"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com.au/catalog/product/view/id/100005",
+            "status_code": 403,
+            "strategy": "source_domain_product_id_url",
+            "url": "https://www.glamira.com.au/catalog/product/view/id/100005"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com/catalog/product/view/id/100005",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.com/catalog/product/view/id/100005"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.co.uk/catalog/product/view/id/100005",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.co.uk/catalog/product/view/id/100005"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.ca/catalog/product/view/id/100005",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ca/catalog/product/view/id/100005"
+          },
+          {
+            "product_id_matches": true,
+            "react_data_found": true,
+            "resolved_url": "https://www.glamira.ie/catalog/product/view/id/100005",
+            "status_code": 200,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ie/catalog/product/view/id/100005"
+          }
+        ],
+        [
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.sg/glamira-ring-palmier.html?alloy=white_yellow-585&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting&diamond=black-onyx",
+            "status_code": 403,
+            "strategy": "original_url",
+            "url": "https://www.glamira.sg/glamira-ring-palmier.html?alloy=white_yellow-585&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting&diamond=black-onyx"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com.au/catalog/product/view/id/100002",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.com.au/catalog/product/view/id/100002"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com/catalog/product/view/id/100002",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.com/catalog/product/view/id/100002"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.co.uk/catalog/product/view/id/100002",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.co.uk/catalog/product/view/id/100002"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.ca/catalog/product/view/id/100002",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ca/catalog/product/view/id/100002"
+          },
+          {
+            "product_id_matches": true,
+            "react_data_found": true,
+            "resolved_url": "https://www.glamira.ie/catalog/product/view/id/100002",
+            "status_code": 200,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ie/catalog/product/view/id/100002"
+          }
+        ],
+        [
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.ro/glamira-ring-lucetta.html?diamond=diamond-Swarovsky&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting&alloy=red-585",
+            "status_code": 403,
+            "strategy": "original_url",
+            "url": "https://www.glamira.ro/glamira-ring-lucetta.html?diamond=diamond-Swarovsky&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting&alloy=red-585"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com.au/catalog/product/view/id/100000",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.com.au/catalog/product/view/id/100000"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.com/catalog/product/view/id/100000",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.com/catalog/product/view/id/100000"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.co.uk/catalog/product/view/id/100000",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.co.uk/catalog/product/view/id/100000"
+          },
+          {
+            "product_id_matches": false,
+            "react_data_found": false,
+            "resolved_url": "https://www.glamira.ca/catalog/product/view/id/100000",
+            "status_code": 403,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ca/catalog/product/view/id/100000"
+          },
+          {
+            "product_id_matches": true,
+            "react_data_found": true,
+            "resolved_url": "https://www.glamira.ie/catalog/product/view/id/100000",
+            "status_code": 200,
+            "strategy": "fallback_domain_product_id_url",
+            "url": "https://www.glamira.ie/catalog/product/view/id/100000"
+          }
+        ]
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "list": 19417
+      }
+    },
+    "category": {
+      "distinct_count": 38,
+      "field_name": "category",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "605",
+        "605",
+        "605",
+        "605",
+        "605"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "int": 4576,
+        "null": 1035,
+        "str": 13806
+      }
+    },
+    "category_name": {
+      "distinct_count": 52,
+      "field_name": "category_name",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "Engagement Rings",
+        "Engagement Rings",
+        "Engagement Rings",
+        "Engagement Rings",
+        "Engagement Rings"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "country_store": {
+      "distinct_count": 6,
+      "field_name": "country_store",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "ie",
+        "ie",
+        "ie",
+        "ie",
+        "ie"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "crawl_url_strategy": {
+      "distinct_count": 3,
+      "field_name": "crawl_url_strategy",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "fallback_domain_product_id_url",
+        "fallback_domain_product_id_url",
+        "fallback_domain_product_id_url",
+        "fallback_domain_product_id_url",
+        "fallback_domain_product_id_url"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "currency": {
+      "distinct_count": 0,
+      "field_name": "currency",
+      "null_count": 19417,
+      "null_percentage": 100.0,
+      "sample_values": [],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 19417
+      }
+    },
+    "error_message": {
+      "distinct_count": 4,
+      "field_name": "error_message",
+      "null_count": 19177,
+      "null_percentage": 98.764,
+      "sample_values": [
+        "HTTPSConnectionPool(host='www.glamira.vn', port=443): Read timed out. (read timeout=10)",
+        "HTTPSConnectionPool(host='www.glamira.vn', port=443): Read timed out. (read timeout=10)",
+        "HTTPSConnectionPool(host='www.glamira.vn', port=443): Read timed out. (read timeout=10)",
+        "HTTPSConnectionPool(host='www.glamira.vn', port=443): Read timed out. (read timeout=10)",
+        "HTTPSConnectionPool(host='www.glamira.vn', port=443): Read timed out. (read timeout=10)"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 19177,
+        "str": 240
+      }
+    },
+    "failure_reason": {
+      "distinct_count": 1,
+      "field_name": "failure_reason",
+      "null_count": 18382,
+      "null_percentage": 94.6696,
+      "sample_values": [
+        "not_found_in_configured_stores",
+        "not_found_in_configured_stores",
+        "not_found_in_configured_stores",
+        "not_found_in_configured_stores",
+        "not_found_in_configured_stores"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 18382,
+        "str": 1035
+      }
+    },
+    "name": {
+      "distinct_count": ">=1000",
+      "field_name": "name",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "Engagement Ring Pemangile",
+        "Engagement Ring Pieretta",
+        "Engagement Ring Pravin",
+        "Engagement Ring Palmier",
+        "Engagement Ring Lucetta"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "original_url": {
+      "distinct_count": ">=1000",
+      "field_name": "original_url",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        "https://www.glamira.co.uk/glamira-ring-pemangile.html?alloy=red-585&diamond=diamond-Swarovsky&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting",
+        "https://www.glamira.com.au/glamira-ring-pieretta.html?itm_source=recommendation&itm_medium=sorting&diamond=amethyst&stone2=diamond-Brillant&stone3=diamond-Brillant&alloy=yellow_white-585",
+        "https://www.glamira.com.au/glamira-ring-pravin.html?alloy=red-585&diamond=diamond-Brillant&stone2=diamond-Brillant&itm_source=recommendation&itm_medium=sorting",
+        "https://www.glamira.sg/glamira-ring-palmier.html?alloy=white_yellow-585&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting&diamond=black-onyx",
+        "https://www.glamira.ro/glamira-ring-lucetta.html?diamond=diamond-Swarovsky&stone2=diamond-sapphire&itm_source=recommendation&itm_medium=sorting&alloy=red-585"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "str": 19417
+      }
+    },
+    "price": {
+      "distinct_count": ">=1000",
+      "field_name": "price",
+      "null_count": 1036,
+      "null_percentage": 5.3355,
+      "sample_values": [
+        "1220.000000",
+        "1127.000000",
+        "1198.000000",
+        "832.000000",
+        "1309.000000"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1036,
+        "str": 18381
+      }
+    },
+    "product_id": {
+      "distinct_count": ">=1000",
+      "field_name": "product_id",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "100003",
+        "100004",
+        "100005",
+        "100002",
+        "100000"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "product_name": {
+      "distinct_count": ">=1000",
+      "field_name": "product_name",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "Engagement Ring Pemangile",
+        "Engagement Ring Pieretta",
+        "Engagement Ring Pravin",
+        "Engagement Ring Palmier",
+        "Engagement Ring Lucetta"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.attribute_set": {
+      "distinct_count": 4,
+      "field_name": "react_data_basic.attribute_set",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "diamonds",
+        "diamonds",
+        "diamonds",
+        "diamonds",
+        "diamonds"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.attribute_set_id": {
+      "distinct_count": 4,
+      "field_name": "react_data_basic.attribute_set_id",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        55,
+        55,
+        55,
+        55,
+        55
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "int": 18382,
+        "null": 1035
+      }
+    },
+    "react_data_basic.category": {
+      "distinct_count": 38,
+      "field_name": "react_data_basic.category",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "605",
+        "605",
+        "605",
+        "605",
+        "605"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "int": 4576,
+        "null": 1035,
+        "str": 13806
+      }
+    },
+    "react_data_basic.category_name": {
+      "distinct_count": 52,
+      "field_name": "react_data_basic.category_name",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "Engagement Rings",
+        "Engagement Rings",
+        "Engagement Rings",
+        "Engagement Rings",
+        "Engagement Rings"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.collection": {
+      "distinct_count": 71,
+      "field_name": "react_data_basic.collection",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "halo",
+        "halo",
+        "exclusive",
+        "halo",
+        "vintage"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.collection_id": {
+      "distinct_count": 70,
+      "field_name": "react_data_basic.collection_id",
+      "null_count": 1574,
+      "null_percentage": 8.1063,
+      "sample_values": [
+        "4377",
+        "4377",
+        "4297",
+        "4377",
+        "4291"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1574,
+        "str": 17843
+      }
+    },
+    "react_data_basic.fixed_silver_weight": {
+      "distinct_count": 4,
+      "field_name": "react_data_basic.fixed_silver_weight",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "float": 3,
+        "int": 18379,
+        "null": 1035
+      }
+    },
+    "react_data_basic.gold_weight": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.gold_weight",
+      "null_count": 1040,
+      "null_percentage": 5.3561,
+      "sample_values": [
+        "2.106",
+        "1.95",
+        "2.1255",
+        "1.365",
+        "2.34"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1040,
+        "str": 18377
+      }
+    },
+    "react_data_basic.material_design": {
+      "distinct_count": 1,
+      "field_name": "react_data_basic.material_design",
+      "null_count": 19392,
+      "null_percentage": 99.8712,
+      "sample_values": [
+        "natural",
+        "natural",
+        "natural",
+        "natural",
+        "natural"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 19392,
+        "str": 25
+      }
+    },
+    "react_data_basic.max_price": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.max_price",
+      "null_count": 1036,
+      "null_percentage": 5.3355,
+      "sample_values": [
+        "47274.000000",
+        "146543.000000",
+        "45553.000000",
+        "43992.000000",
+        "127352.000000"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1036,
+        "str": 18381
+      }
+    },
+    "react_data_basic.max_price_format": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.max_price_format",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "\u20ac47,274.00",
+        "\u20ac146,543.00",
+        "\u20ac45,553.00",
+        "\u20ac43,992.00",
+        "\u20ac127,352.00"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.min_price": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.min_price",
+      "null_count": 1036,
+      "null_percentage": 5.3355,
+      "sample_values": [
+        "331.000000",
+        "302.000000",
+        "278.000000",
+        "284.000000",
+        "290.000000"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1036,
+        "str": 18381
+      }
+    },
+    "react_data_basic.min_price_format": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.min_price_format",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "\u20ac331.00",
+        "\u20ac302.00",
+        "\u20ac278.00",
+        "\u20ac284.00",
+        "\u20ac290.00"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.name": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.name",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "Engagement Ring Pemangile",
+        "Engagement Ring Pieretta",
+        "Engagement Ring Pravin",
+        "Engagement Ring Palmier",
+        "Engagement Ring Lucetta"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.none_metal_weight": {
+      "distinct_count": 2,
+      "field_name": "react_data_basic.none_metal_weight",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "int": 18381,
+        "null": 1035,
+        "str": 1
+      }
+    },
+    "react_data_basic.price": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.price",
+      "null_count": 1036,
+      "null_percentage": 5.3355,
+      "sample_values": [
+        "1220.000000",
+        "1127.000000",
+        "1198.000000",
+        "832.000000",
+        "1309.000000"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1036,
+        "str": 18381
+      }
+    },
+    "react_data_basic.product_id": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.product_id",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        100003,
+        100004,
+        100005,
+        100002,
+        100000
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "int": 18382,
+        "null": 1035
+      }
+    },
+    "react_data_basic.product_type": {
+      "distinct_count": 15,
+      "field_name": "react_data_basic.product_type",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "ring",
+        "ring",
+        "ring",
+        "ring",
+        "ring"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.product_type_value": {
+      "distinct_count": 14,
+      "field_name": "react_data_basic.product_type_value",
+      "null_count": 1055,
+      "null_percentage": 5.4334,
+      "sample_values": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1055,
+        "str": 18362
+      }
+    },
+    "react_data_basic.qty": {
+      "distinct_count": 1,
+      "field_name": "react_data_basic.qty",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "int": 18382,
+        "null": 1035
+      }
+    },
+    "react_data_basic.sku": {
+      "distinct_count": ">=1000",
+      "field_name": "react_data_basic.sku",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "pemangile",
+        "Pieretta",
+        "PRAVIN",
+        "PALMIER",
+        "Ophelia-Ring"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.store_code": {
+      "distinct_count": 6,
+      "field_name": "react_data_basic.store_code",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "glie",
+        "glie",
+        "glie",
+        "glie",
+        "glie"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "react_data_basic.type_id": {
+      "distinct_count": 4,
+      "field_name": "react_data_basic.type_id",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "simple",
+        "simple",
+        "simple",
+        "simple",
+        "simple"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "requested_product_id": {
+      "distinct_count": ">=1000",
+      "field_name": "requested_product_id",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        "100003",
+        "100004",
+        "100005",
+        "100002",
+        "100000"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "str": 19417
+      }
+    },
+    "resolved_url": {
+      "distinct_count": ">=1000",
+      "field_name": "resolved_url",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "https://www.glamira.ie/catalog/product/view/id/100003",
+        "https://www.glamira.ie/catalog/product/view/id/100004",
+        "https://www.glamira.ie/catalog/product/view/id/100005",
+        "https://www.glamira.ie/catalog/product/view/id/100002",
+        "https://www.glamira.ie/catalog/product/view/id/100000"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "scraped_at": {
+      "distinct_count": ">=1000",
+      "field_name": "scraped_at",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        "2026-06-19T07:07:36.049900+00:00",
+        "2026-06-19T07:07:36.124322+00:00",
+        "2026-06-19T07:07:36.165719+00:00",
+        "2026-06-19T07:07:36.229171+00:00",
+        "2026-06-19T07:07:36.216668+00:00"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "str": 19417
+      }
+    },
+    "sku": {
+      "distinct_count": ">=1000",
+      "field_name": "sku",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "pemangile",
+        "Pieretta",
+        "PRAVIN",
+        "PALMIER",
+        "Ophelia-Ring"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    },
+    "source_url": {
+      "distinct_count": ">=1000",
+      "field_name": "source_url",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        "https://www.glamira.ie/catalog/product/view/id/100003",
+        "https://www.glamira.ie/catalog/product/view/id/100004",
+        "https://www.glamira.ie/catalog/product/view/id/100005",
+        "https://www.glamira.ie/catalog/product/view/id/100002",
+        "https://www.glamira.ie/catalog/product/view/id/100000"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "str": 19417
+      }
+    },
+    "status": {
+      "distinct_count": 2,
+      "field_name": "status",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "sample_values": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "str": 19417
+      }
+    },
+    "store_code": {
+      "distinct_count": 6,
+      "field_name": "store_code",
+      "null_count": 1035,
+      "null_percentage": 5.3304,
+      "sample_values": [
+        "glie",
+        "glie",
+        "glie",
+        "glie",
+        "glie"
+      ],
+      "total_records": 19417,
+      "type_counts": {
+        "null": 1035,
+        "str": 18382
+      }
+    }
+  },
+  "possible_primary_keys": [],
+  "profile_scope": "top-level product fields plus react_data_basic.* only",
+  "relationship_candidates": [
+    "requested_product_id",
+    "product_id",
+    "react_data_basic.product_id"
+  ],
+  "source_path": "data/input/product_information.jsonl",
+  "total_records": 19417
+}

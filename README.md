@@ -39,6 +39,10 @@ Profile a dataset:
 .venv/bin/python main.py profile --dataset ip_locations
 ```
 
+For `product_information`, the profiling command intentionally writes the focused
+`product_information_basic_react_data_*` reports. It includes top-level product
+fields and `react_data_basic.*` only.
+
 Dry-run an export without AWS upload:
 
 ```bash
@@ -69,6 +73,11 @@ After installing the package in editable mode, the same CLI is available as `dat
 - Template Method: `RawIngestionPipeline.run()` defines the ETL order.
 - Observer: S3 object-created event invokes Lambda when `_READY.json` lands.
 - Facade: `main.py` exposes simple CLI commands over the pipeline internals.
+
+## Assignment-facing functions
+
+- `export_to_s3()` is implemented in `src/data_pipeline/pipeline.py`.
+- `trigger_redshift_load()` is implemented in `lambda_function/handler.py`.
 
 ## Deliverables
 
